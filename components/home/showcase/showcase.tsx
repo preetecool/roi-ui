@@ -124,7 +124,7 @@ function InstallsCard() {
             tickFormatter={(value: number) => compact.format(value)}
             tickLine={false}
             tickMargin={4}
-            width={32}
+            width="auto"
           />
           <ChartTooltip content={<ChartTooltipContent />} />
           <ChartLegend content={<ChartLegendContent />} />
