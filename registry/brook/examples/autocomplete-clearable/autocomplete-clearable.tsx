@@ -6,6 +6,7 @@ import {
   AutocompleteClear,
   AutocompleteEmpty,
   AutocompleteInput,
+  AutocompleteInputGroup,
   AutocompleteItem,
   AutocompleteList,
   AutocompletePopup,
@@ -38,14 +39,14 @@ export default function AutocompleteClearable() {
         onValueChange={setValue}
         value={value}
       >
-        <div className={styles.inputWrapper}>
+        <AutocompleteInputGroup className={styles.inputWrapper}>
           <AutocompleteInput className={styles.input} id="clearable-input" placeholder="Search frameworks..." />
           <AutocompleteClear />
-        </div>
+        </AutocompleteInputGroup>
 
         <AutocompletePortal>
           <AutocompletePositioner>
-            <AutocompletePopup className={styles.popup}>
+            <AutocompletePopup>
               <AutocompleteEmpty>No frameworks found.</AutocompleteEmpty>
               <AutocompleteList>
                 {(item: (typeof frameworks)[0]) => (

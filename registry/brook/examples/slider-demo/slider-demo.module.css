@@ -5,6 +5,7 @@
 
 .valueDisplay {
   font-size: 0.875rem;
+  line-height: 1.5;
   font-weight: 500;
   color: var(--foreground);
   margin-bottom: 0.5rem;

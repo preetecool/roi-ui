@@ -37,12 +37,12 @@ function TabsTrigger({ className, ...props }: Tabs.Tab.Props) {
       className={cn(
         "inline-flex items-center justify-center whitespace-nowrap rounded-[var(--radius)]",
         "bg-transparent px-3 py-1.5 font-[450] text-[var(--color-muted-foreground)] text-sm leading-[1.375]",
-        "relative mr-1 flex-shrink-0 cursor-pointer border-[0.5px] border-transparent",
+        "relative mr-1 flex-shrink-0 cursor-pointer border border-transparent",
         "max-sm:text-[0.8125rem]",
         "hover:text-[var(--color-foreground)]",
         "focus-visible:outline focus-visible:outline-2 focus-visible:outline-[var(--color-ring)]",
         "disabled:pointer-events-none disabled:opacity-50",
-        "data-[active]:border data-[active]:border-[var(--color-border)] data-[active]:bg-[var(--color-muted)] data-[active]:text-[var(--color-foreground)]",
+        "data-[active]:border-[var(--color-border)] data-[active]:bg-[var(--color-muted)] data-[active]:text-[var(--color-foreground)]",
         "data-[orientation=vertical]:w-full data-[orientation=vertical]:justify-start",
         className
       )}

@@ -60,11 +60,3 @@ input.input {
     box-shadow: none;
   }
 }
-
-.popup {
-  width: 360px;
-
-  @media (max-width: 640px) {
-    width: calc(100vw - 2rem);
-  }
-}
