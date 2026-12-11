@@ -27,6 +27,10 @@ function AutocompleteInput({ className, ...props }: React.ComponentProps<typeof 
   );
 }
 
+function AutocompleteInputGroup({ ...props }: React.ComponentProps<typeof Autocomplete.InputGroup>) {
+  return <Autocomplete.InputGroup data-slot="autocomplete-input-group" {...props} />;
+}
+
 function AutocompleteTrigger({ className, children, ...props }: React.ComponentProps<typeof Autocomplete.Trigger>) {
   return (
     <Autocomplete.Trigger
@@ -249,6 +253,7 @@ export {
   AutocompleteGroupLabel,
   AutocompleteIcon,
   AutocompleteInput,
+  AutocompleteInputGroup,
   AutocompleteItem,
   AutocompleteList,
   AutocompletePopup,

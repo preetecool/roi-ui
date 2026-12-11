@@ -19,6 +19,10 @@ function AutocompleteInput({ className, ...props }: React.ComponentProps<typeof 
   return <Autocomplete.Input className={cn(styles.inputOverride, className)} render={<Input />} {...props} />;
 }
 
+function AutocompleteInputGroup({ ...props }: React.ComponentProps<typeof Autocomplete.InputGroup>) {
+  return <Autocomplete.InputGroup data-slot="autocomplete-input-group" {...props} />;
+}
+
 function AutocompleteTrigger({ className, children, ...props }: React.ComponentProps<typeof Autocomplete.Trigger>) {
   return (
     <Autocomplete.Trigger className={cn(styles.trigger, className)} data-slot="autocomplete-trigger" {...props}>
@@ -139,6 +143,7 @@ export {
   AutocompleteGroupLabel,
   AutocompleteIcon,
   AutocompleteInput,
+  AutocompleteInputGroup,
   AutocompleteItem,
   AutocompleteList,
   AutocompletePopup,

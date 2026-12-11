@@ -23,6 +23,7 @@ function SliderControl({ className, ...props }: Slider.Control.Props) {
       className={cn(
         "box-border flex w-full touch-none select-none items-center py-3",
         "data-[orientation=vertical]:h-full data-[orientation=vertical]:w-auto data-[orientation=vertical]:px-3 data-[orientation=vertical]:py-0",
+        "max-sm:py-4",
         className
       )}
       data-slot="slider-control"
